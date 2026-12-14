@@ -161,3 +161,11 @@ Contributions are warmly welcome! Please see [CONTRIBUTING.md](./CONTRIBUTING.md
 
 This project is licensed under the [MIT License](./LICENSE).
 
+
+## Interactive CLI Demo
+
+Run the interactive terminal demo to test agent actions:
+
+```bash
+npx ts-node examples/cli-demo.ts
+```
